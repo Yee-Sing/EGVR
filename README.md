@@ -1,6 +1,6 @@
-This repository presents our work, “Dynamic Adverse Weather Video Restoration with Event-Based Disturbance-Aware Mask.”
-
 # Dynamic Adverse Weather Video Restoration with Event-Based Disturbance-Aware Mask
+
+This repository presents our work, “Dynamic Adverse Weather Video Restoration with Event-Based Disturbance-Aware Mask.”
 
 <table>
 <tr>
